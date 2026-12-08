@@ -1,0 +1,13 @@
+{
+  "discovery": {
+    "category": "player",
+    "subtitle": "subtitles.areatitle.discovery",
+    "sounds": [
+      {
+        "name": "areatitle:discovery",
+        "stream": false,
+        "attenuation_distance": 32
+      }
+    ]
+  }
+}
